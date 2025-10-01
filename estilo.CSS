@@ -1,0 +1,168 @@
+.containerh {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: auto auto;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0ea5e9; 
+    border-radius: 20px;
+    padding: 10px;
+}
+.logo img {
+    max-width: 120px;
+    border-radius: 10px;
+}
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #38bdf8; 
+    border-radius: 20px;
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+}
+.menu {
+    grid-column: 1 / 3;
+}
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    background-color: #e0f2fe;
+    padding: 10px;
+    border-radius: 20px;
+}
+.menu ul li {
+    font-size: larger;
+    padding: 5px 10px;
+    cursor: pointer;
+    color: #0369a1;
+    font-weight: 600;
+}
+.menu ul li:hover {
+    text-decoration: underline;
+    color: #0284c7;
+}
+.contenedorland {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.sidebar {
+    background-color: #bae6fd;
+    border-radius: 20px;
+    padding: 20px;
+}
+.sidebar h2 {
+    margin-bottom: 10px;
+    color: #075985;
+}
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+.sidebar ul li {
+    margin-bottom: 5px;
+    color: #0c4a6e;
+}
+.botonsid {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+.botonsid button {
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    background-color: #38bdf8;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+.botonsid button:hover {
+    background-color: #0284c7;
+}
+.maincontent {
+    background-color: #f0f9ff;
+    border-radius: 20px;
+    padding: 20px;
+}
+.maincontent h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #075985;
+}
+.cursos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.cursos div {
+    text-align: center;
+    max-width: 200px;
+}
+.cursos img {
+    width: 150px;
+    border-radius: 15px;
+    border: 2px solid #bae6fd;
+}
+.contenedorprof {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.profesorp,
+.profesor {
+    background-color: #ffffff;
+    border: solid thin #38bdf8;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: left;    
+    display: flex;         
+    align-items: center;  
+    gap: 15px;             
+}
+.profesorp img,
+.profesor img {
+    width: 120px;        
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid #e0f2fe;
+}
+footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    background-color: #0ea5e9;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 30px;
+    gap: 20px;
+    color: white;
+}
+footer h2 {
+    margin-bottom: 10px;
+}
+footer p, footer a {
+    font-size: 14px;
+    color: #f0f9ff;
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+    color: #bae6fd;
+}
+footer iframe{
+    height: auto;
+    padding: auto;
+    width: 30%;
+}
